@@ -1,0 +1,4 @@
+source,date,ticker,corrected_value,reason
+prices,2024-08-31,MEDICO,805.74,Missing price
+prices,2025-05-31,BRYGHUS,603.30,Decimal error in price
+holdings,2026-02-28,FJORDBANK,0.1255,Typing error in weight

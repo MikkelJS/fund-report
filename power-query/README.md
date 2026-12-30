@@ -1,0 +1,1 @@
+The Power Query code from the workbook, one file per query. `PricesRaw`, `HoldingsRaw`, `Benchmark` and `Corrections` read the CSV files. `PriceCorrections` and `HoldingsCorrections` split the corrections. `Prices` and `Holdings` are the corrected data. File paths are replaced with `/path/to/`.
