@@ -1,6 +1,6 @@
 # Automated fund performance report (Excel, Power Query, VBA)
 
-An Excel model that imports fund data, checks it for errors, calculates return and risk against a benchmark, and saves a one-page monthly report as a PDF. One button runs the whole process on the Report sheet.
+An Excel model that imports fund data, checks it for errors, calculates return and risk against a benchmark, and saves a one-page monthly report as a PDF. One button on the Report sheet runs the whole process.
 
 > **All data is simulated.** The fund, the companies, the prices and the weights are fictional.
 
@@ -13,7 +13,7 @@ From October 2023 to October 2026 the fund returned 45.0% against 30.9% for the 
 ## How the model works
 
 1. **Power Query** imports CSV files with prices, weights and benchmark. Known errors are corrected from a separate file with a reason for each, so the raw data is not changed.
-2. **The Checks sheet** counts missing prices, duplicates, months where the weights do not sum to 100%, price jumps above 40%, different end dates and unknown. It shows the count before and after corrections to check whether all errors have been corrected.
+2. **The Checks sheet** counts missing prices, duplicates, months where the weights do not sum to 100%, price jumps above 40%, different end dates and unknown stocks. It shows the count before and after corrections, so you can see whether all errors have been fixed.
 3. **The Calculations sheet** finds monthly and cumulative return, active return, excess return, drawdown and each stock's contribution to the month's return.
 4. **A VBA macro** refreshes the data and saves the report as a PDF. It stops if a check fails, or if the written comment belongs to another month.
 
@@ -63,10 +63,10 @@ Built and tested in Excel for Mac 16.116.3. It has not been tested on Windows.
 
 - The data is simulated, so the model has not been tested on a real data source.
 - Returns are before costs and tax, and there are no flows in or out of the fund.
-- The measures are made on 36 months of data and are therefore uncertain. Monthly returns are assumed to be uncorrelated.
+- The measures are based on 36 months of data and are therefore uncertain. Monthly returns are assumed to be uncorrelated.
 - The stocks are typed in as column headers. A new stock triggers a check but has to be added by hand.
 - New errors in the data are caught, but the correction has to be added by hand in `corrections.csv`.
 
-## AI
+## Use of AI
 
-I built the workbook myself with Claude as a tutor, as it being my first time building this type of report. Claude made the simulated data and the script behind it, and helped with macro setup.
+I built the workbook myself with Claude as a tutor, as it was my first time building this type of report. Claude made the simulated data and the script behind it, and helped with the macro setup.
