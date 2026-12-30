@@ -8,7 +8,7 @@ An Excel model that imports fund data, checks it for errors, calculates return a
 
 ## Result
 
-From October 2023 to October 2026 the fund returned 45.0% against 30.9% for the benchmark, but with higher risk: volatility was 15.5% against 11.9%, tracking error 7.8% and beta 1.13.
+From October 2023 to October 2026 the fund returned 45.0% against 30.9% for the benchmark, but with higher risk: volatility was 15.5% against 11.9%, tracking error 7.8% and beta 1.13. With only 36 months of data, this does not show that the fund is better than its benchmark.
 
 ## How the model works
 
@@ -69,4 +69,4 @@ Built and tested in Excel for Mac 16.116.3. It has not been tested on Windows.
 
 ## Use of AI
 
-I built the workbook myself with Claude as a tutor, as it was my first time building this type of report. Claude made the simulated data and the script behind it, and helped with the macro setup.
+I built the workbook myself with Claude as a tutor, as it was my first time building this type of report. Claude made the simulated data and the script behind it, and helped with the design, the formulas, the macro and this README.
