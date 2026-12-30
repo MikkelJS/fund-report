@@ -69,4 +69,4 @@ Built and tested in Excel for Mac 16.116.3. It has not been tested on Windows.
 
 ## Use of AI
 
-I built the workbook myself with Claude as a tutor, as it was my first time building this type of report. Claude made the simulated data and the script behind it, and helped with the design, the formulas, the macro and this README.
+I built the workbook myself with Claude as a tutor, as it was my first time building this type of report. Claude made the simulated data and the script behind it, and helped with the macro and this README.
